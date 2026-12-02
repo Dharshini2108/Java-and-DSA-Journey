@@ -6,10 +6,15 @@ public class CountofDigits {
         int n = in.nextInt();
         int temp = n;
         int count =0,digit;
-        while(temp>0){
-            digit = temp % 10;
-            count = count+1;
-            temp = temp/10;
+        if(temp==0){
+            count=1;
+        }
+        else{
+            while(temp>0){
+                digit = temp % 10;
+                count = count+1;
+                temp = temp/10;
+            }
         }
         System.out.println("Count of digits("+n+") ="+count);
     }
